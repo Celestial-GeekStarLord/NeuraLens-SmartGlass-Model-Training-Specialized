@@ -1,14 +1,7 @@
-path: C:\Users\Lucas Dev\Downloads\neuralens.v2-v2.yolov8
-train: /train/images
-val: /valid/images
-test: /test/images
+path: .  # Points to C:\Users\Lucas Dev\Downloads\neuralens.v2-v2.yolov8
+train: train/images
+val: valid/images
+test: test/images
 
 nc: 20
 names: ['bag', 'bin', 'bottle', 'cctv_camera', 'chair', 'copy', 'curtain', 'desk', 'door', 'glass', 'jug', 'light', 'pen', 'person', 'plants', 'poster', 'smartboard', 'stairs', 'switch', 'watch']
-
-roboflow:
-  workspace: neurra
-  project: neuralens
-  version: 2
-  license: CC BY 4.0
-  url: https://universe.roboflow.com/neurra/neuralens/dataset/2
