@@ -30,7 +30,7 @@ def main():
     
     # LOAD MODEL
     
-    model = YOLO("runs/neuralens/weights/last.pt")
+    model = YOLO("yolo26n.pt")
 
     
     # TRAINING CONFIGURATION
@@ -39,7 +39,7 @@ def main():
     os.makedirs(MODEL_SAVE_DIR, exist_ok=True)
 
     model.train(
-        resume=True,
+        
         data=DATA_YAML,
         epochs=100,           
         imgsz=640,            

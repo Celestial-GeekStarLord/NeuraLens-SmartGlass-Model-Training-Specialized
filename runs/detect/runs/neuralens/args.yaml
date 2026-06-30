@@ -1,6 +1,6 @@
 task: detect
 mode: train
-model: yolov8n.pt
+model: yolo26n.pt
 data: data.yaml
 epochs: 100
 time: null
